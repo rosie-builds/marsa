@@ -27,7 +27,7 @@ PWA لحجوزات رحلات اليخوت في الجونة والغردقة و
 
 ### الملفات
 
-- `index.html` — الصفحة الرئيسية + شاشات الموقع (موبايل 390×844) — الشاشات: home · list · details
+- `index.html` — شِل عرض المتجر (فون ٣٩٠×٨٤٤) · `mobile.html` — الصفحة الرئيسية + شاشات الموقع (موبايل 390×844) — الشاشات: home · list · details
 - `booking.html` — شاشات الحجز والدفع (موبايل 390×844) — الشاشات: booking · payment · done
 - `admin.html` — لوحة التحكم (1440×900) — الشاشات: admin · orders · prod · trash · season
 - `admin-mobile.html` — لوحة التحكم على الموبايل (390×844)
@@ -37,8 +37,8 @@ PWA لحجوزات رحلات اليخوت في الجونة والغردقة و
 
 ### التشغيل
 
-افتح `index.html` في المتصفح مباشرة. كل ملف فيه أكتر من شاشة؛ الشاشة اللي تظهر بتتحدد بالـhash، مثال:
-`index.html#home` · `admin.html#orders` · `admin.html#season`
+افتح `mobile.html` في المتصفح مباشرة. كل ملف فيه أكتر من شاشة؛ الشاشة اللي تظهر بتتحدد بالـhash، مثال:
+`mobile.html#home` · `admin.html#orders` · `admin.html#season`
 
 ### الحقوق
 
